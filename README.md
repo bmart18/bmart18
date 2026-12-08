@@ -13,6 +13,8 @@ A portable, ESP32-based automotive performance meter combining GPS and an IMU to
 
 Built from a custom-soldered, battery-powered prototype, with experimental sensor fusion and gravity compensation under development.
 
+<img src="drivetick.png"  width="250" />
+
 **Focus areas:**
 - Embedded C++ and real-time sensor acquisition
 - GPS/IMU sensor fusion and signal processing
