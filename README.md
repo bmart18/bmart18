@@ -11,9 +11,9 @@ Software developer focused on automation, backend systems, and practical tools t
 
 A portable, ESP32-based automotive performance meter combining GPS and an IMU to measure speed, acceleration, G-forces, and estimated 0–60 times. Features a touchscreen interface, a mobile-friendly Wi-Fi dashboard, wireless firmware updates, and downloadable test recordings.
 
-Built from a custom-soldered, battery-powered prototype, with experimental sensor fusion and gravity compensation under development.
+<img src="drivetick.png"  width="350" align="right"/>
 
-<img src="drivetick.png"  width="250" />
+Built from a custom-soldered, battery-powered prototype, with experimental sensor fusion and gravity compensation under development.
 
 **Focus areas:**
 - Embedded C++ and real-time sensor acquisition
