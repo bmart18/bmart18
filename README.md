@@ -7,16 +7,18 @@ Software developer focused on automation, backend systems, and practical tools t
 
 ## Featured Project
 
-## War Drive Dashboard
+## DriveTick
 
-An interactive, full-stack web dashboard for visualising and annotating wardriving logs. Accepts .log or .csv files, explores networks on a live Leaflet map, search/filter the full data table, and leave persistent notes on individual entries (shown in right figure).
+A portable, ESP32-based automotive performance meter combining GPS and an IMU to measure speed, acceleration, G-forces, and estimated 0–60 times. Features a touchscreen interface, a mobile-friendly Wi-Fi dashboard, wireless firmware updates, and downloadable test recordings.
 
-This system estimates access point locations using RSSI-based trilateration (distance-based localization, shown in the left figure). Distances are derived from a path-loss model and used to compute an initial position estimate, which is then refined via iterative weighted least-squares.
+Built from a custom-soldered, battery-powered prototype, with experimental sensor fusion and gravity compensation under development.
 
-<p >
-  <img align="left" src="Location-Estimation(1).png" height="225" />
-  <img src="drive-dashboard.PNG" height="225" />
-</p>
+**Focus areas:**
+- Embedded C++ and real-time sensor acquisition
+- GPS/IMU sensor fusion and signal processing
+- Touchscreen and web interface development
+- Hardware prototyping and performance validation
+
 
 ---
 
@@ -45,6 +47,14 @@ Focus areas:
 
 <ins>Supported Platforms</ins><br>
 <img src="icon.png" width="50" />  <img src="schwab.png" width="50" />   <img src="binance.png" width="50" />    
+
+---
+
+## War Drive Dashboard
+
+An interactive, full-stack web dashboard for visualising and annotating wardriving logs. Accepts .log or .csv files, explores networks on a live Leaflet map, search/filter the full data table, and leave persistent notes on individual entries.
+
+This system estimates access point locations using RSSI-based trilateration (distance-based localization). Distances are derived from a path-loss model and used to compute an initial position estimate, which is then refined via iterative weighted least-squares.
 
 ---
 
